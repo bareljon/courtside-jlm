@@ -89,11 +89,35 @@ def build(games, standings, captured_at, source):
             require(a!=b,'Unexpected tie or double technical loss; verify rule before publishing')
             status='played'
         matches.append(dict(id='|'.join(map(str,key)),round=rnd,home=home,away=away,datetime=dt.isoformat(),day=day,venue=venue.strip(),home_score=a,away_score=b,status=status))
-    expected_count=len(official)*(len(official)-1)//2
-    if len(matches)!=expected_count:
-        print("Feed diagnostic:",json.dumps({"games":len(matches),"teams":len(official),"expected":expected_count,"rounds":dict(Counter(m['round'] for m in matches)),"fixtures_per_team":dict(Counter(n for m in matches for n in (m['home'],m['away']))),"pair_count":len({tuple(sorted((m['home'],m['away']))) for m in matches})},ensure_ascii=False),flush=True)
-    require(len(matches)==expected_count,'Unexpected fixture count for single round robin')
-    require(len({tuple(sorted((m['home'],m['away']))) for m in matches})==len(matches),'Repeated or missing opponent pair')
+    # The official schedule may add a second full round robin for active teams.
+    # Require each leg to be complete, and never treat a missing fixture as a bye.
+    names=set(official)
+    first_rounds=len(names)-1+(len(names)%2)
+    def pair(m):
+        return tuple(sorted((m['home'],m['away'])))
+    def complete_leg(leg,participants,offset):
+        expected={tuple(sorted((a,b))) for a in participants for b in participants if a!=b}
+        require(len(leg)==len(expected) and {pair(m) for m in leg}==expected,
+                f'Incomplete or repeated fixture in leg after round {offset}: got {len(leg)}, expected {len(expected)}')
+        limit=len(participants)-1+(len(participants)%2)
+        require({m['round'] for m in leg}==set(range(offset+1,offset+limit+1)),
+                f'Unexpected rounds in leg after round {offset}')
+        for rnd in range(offset+1,offset+limit+1):
+            teams_in_round=[n for m in leg if m['round']==rnd for n in (m['home'],m['away'])]
+            require(len(teams_in_round)==2*(len(participants)//2) and len(teams_in_round)==len(set(teams_in_round)),
+                    f'Invalid fixture assignments in round {rnd}')
+    first=[m for m in matches if m['round']<=first_rounds]
+    second=[m for m in matches if m['round']>first_rounds]
+    print("Feed structure:",json.dumps({"games":len(matches),"teams":len(names),"first_leg":len(first),"second_leg":len(second)},ensure_ascii=False),flush=True)
+    complete_leg(first,names,0)
+    if second:
+        active={n for m in second for n in (m['home'],m['away'])}
+        require(len(active)>=2,'Invalid second leg participants')
+        for name in names-active:
+            excluded=[m for m in first if name in (m['home'],m['away'])]
+            require(all(m['status']=='technical' and ((m['home']==name and m['home_score']==0) or (m['away']==name and m['away_score']==0)) for m in excluded),
+                    f'Team omitted from second leg without all first-leg technical losses: {name}')
+        complete_leg(second,active,first_rounds)
     matches.sort(key=lambda m:(m['datetime'],m['id']))
     for m in matches:
         h,a=m['home'],m['away']; x,y=m['home_score'],m['away_score']; status=m['status']
