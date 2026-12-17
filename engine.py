@@ -89,7 +89,10 @@ def build(games, standings, captured_at, source):
             require(a!=b,'Unexpected tie or double technical loss; verify rule before publishing')
             status='played'
         matches.append(dict(id='|'.join(map(str,key)),round=rnd,home=home,away=away,datetime=dt.isoformat(),day=day,venue=venue.strip(),home_score=a,away_score=b,status=status))
-    require(len(matches)==len(official)*(len(official)-1)//2,'Unexpected fixture count for single round robin')
+    expected_count=len(official)*(len(official)-1)//2
+    if len(matches)!=expected_count:
+        print("Feed diagnostic:",json.dumps({"games":len(matches),"teams":len(official),"expected":expected_count,"rounds":dict(Counter(m['round'] for m in matches)),"fixtures_per_team":dict(Counter(n for m in matches for n in (m['home'],m['away']))),"pair_count":len({tuple(sorted((m['home'],m['away']))) for m in matches})},ensure_ascii=False),flush=True)
+    require(len(matches)==expected_count,'Unexpected fixture count for single round robin')
     require(len({tuple(sorted((m['home'],m['away']))) for m in matches})==len(matches),'Repeated or missing opponent pair')
     matches.sort(key=lambda m:(m['datetime'],m['id']))
     for m in matches:
