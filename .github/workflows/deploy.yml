@@ -1,0 +1,64 @@
+name: Refresh and publish Courtside JLM
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 7 * * *'
+      timezone: Asia/Jerusalem
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: 'Fetch live league data before deployment'
+        type: boolean
+        default: true
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: courtside-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Validate engine
+        run: python -m unittest discover -s tests -v
+      - name: Refresh public data
+        id: refresh
+        if: github.event_name != 'workflow_dispatch' || inputs.refresh
+        continue-on-error: true
+        run: python engine.py
+      - name: Preserve validated snapshot and history
+        if: steps.refresh.outcome == 'success'
+        run: |
+          git config user.name 'courtside-data[bot]'
+          git config user.email 'courtside-data[bot]@users.noreply.github.com'
+          git add data/league.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh validated league data'
+            git push origin HEAD:main
+          fi
+      - name: Build website
+        run: python build.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: public
+      - uses: actions/deploy-pages@v4
+        id: deployment
+      - name: Report failed live refresh
+        if: steps.refresh.outcome == 'failure'
+        run: |
+          echo "::error::Live data refresh failed. Published the last validated snapshot instead."
+          exit 1
