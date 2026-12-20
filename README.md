@@ -16,3 +16,5 @@ Short game links use season/round/team slugs and preserve the exact fixture. Nav
 Waze shortcuts now serve a user-gesture launch page with direct native app, official web and alternative map links. No automatic install redirect. New Waze share links include ?v=2 to avoid a cached old redirect.
 
 WhatsApp Waze links use the official direct HTTPS deep-link format rather than a redirect. When an installed app cannot be launched by the OS, the game preparation screen still offers the native launch-page fallback. Verified coordinates are used only for Ramot; other venues use the published street address. Existing short launch URLs remain supported.
+
+- v1.2 uses approved D1 Jerusalem branding, including separate Android maskable and Apple touch icons, favicon, and C1 header (96px mobile / 108px desktop at top, 40px while scrolling). Theme mode is saved in user preferences. The production build keeps the existing production URL, storage keys and calendar UIDs.
