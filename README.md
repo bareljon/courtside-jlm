@@ -12,3 +12,5 @@ Jerusalem Workplace Basketball League – Courtside JLM.
 - Deploy workflow remains scoped to `main`; the validation workflow only checks PRs and uploads a test artifact, never publishes Pages.
 
 Short game links use season/round/team slugs and preserve the exact fixture. Navigation shortcuts in public/n/ are generated from venue configuration, with an explicit map-link fallback. Venue display labels do not alter the official snapshot.
+
+Waze shortcuts now serve a user-gesture launch page with direct native app, Android intent, official web and alternative map links. No automatic install redirect. New Waze share links include ?v=2 to avoid a cached old redirect.
