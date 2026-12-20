@@ -10,3 +10,5 @@ Jerusalem Workplace Basketball League – Courtside JLM.
 - PWA installation depends on the browser and HTTPS (localhost is supported for testing). Offline access uses the last cached successful page; the official capture date is displayed.
 - Direct push notifications are **not enabled**. Web Push needs a protected subscription store, server signing credentials, opt-in, a reliable scheduled sender, deduplication and endpoint cleanup. A free-tier Cloudflare Worker + database is plausible at this scale, but actual end-to-end delivery and cost/limits must be tested with an account before enabling. Until then, iCalendar reminders are the supported mechanism. No push credentials or private endpoints belong in this repo.
 - Deploy workflow remains scoped to `main`; the validation workflow only checks PRs and uploads a test artifact, never publishes Pages.
+
+Short game links use season/round/team slugs and preserve the exact fixture. Navigation shortcuts in public/n/ are generated from venue configuration, with an explicit map-link fallback. Venue display labels do not alter the official snapshot.

@@ -13,6 +13,7 @@ Only presentation metadata (public venue names/addresses and organization badges
 - LAVI: https://giv-solutions.com/our-customers/
 - Gilo: https://www.matnasgilo.org.il/page.php?type=contactUs ; https://ibasketball.co.il/team/6509-הפועל-גילה-ירושלים/
 - Pisgat Zeev sports hall: https://www.pzeev.org.il/page.php?ht=&id=3765&m=50&type=page
-- Ramot: https://ibasketball.co.il/venue/1707/ (street only; ask admin for actual entrance/pin).
+- Ramot: admin-confirmed parking entrance on Asirei Zion; https://maps.app.goo.gl/dCpK5mS5vyBB4v5E8 resolves to 31.814139,35.194675. This is a parking entrance, not the sports hall door.
+- Pisgat Zeev display name updated per admin: community Pais center at Teddy Kollek high school. Keep the published sports hall address (Sayeret Dukhifat 4); the exact entrance has not been separately confirmed.
 
-To correct a label/venue, update config/presentation.json, not the league snapshot. Preserve calendar slugs once published; new teams get a stable fallback slug. Unconfirmed addresses only use text search, never invented coordinates. Logo assets are embedded optimized WebP; no runtime third-party image requests. Remove/replace symbols on request. 
+To correct a label/venue, update config/presentation.json, not the league snapshot. Preserve team and venue slugs once published (calendar, game and navigation links); new teams get a stable fallback slug. Unconfirmed addresses only use text search, never invented coordinates. Logo assets are embedded optimized WebP; no runtime third-party image requests. Remove/replace symbols on request. 
