@@ -2,13 +2,13 @@
   "season": "2026-2027",
   "source_url": "https://amuta-sport.org.il/leagues/basketball-c/",
   "source": "live",
-  "captured_at": "2026-12-22T16:51:13.191063+02:00",
+  "captured_at": "2026-12-23T07:38:39.811648+02:00",
   "validation": "matched_official_standings",
   "counts": {
     "technical": 12,
     "played": 20,
-    "overdue": 1,
-    "pending": 48
+    "overdue": 4,
+    "pending": 45
   },
   "games": [
     {
@@ -381,7 +381,7 @@
       "venue": "מתנ\"ס רמות",
       "home_score": null,
       "away_score": null,
-      "status": "pending"
+      "status": "overdue"
     },
     {
       "id": "7|בנק ירושלים|משרד האוצר",
@@ -393,7 +393,7 @@
       "venue": "מתנ\"ס גילה",
       "home_score": null,
       "away_score": null,
-      "status": "pending"
+      "status": "overdue"
     },
     {
       "id": "7|ל. לסטטיסטיקה|משרד החוץ",
@@ -405,7 +405,7 @@
       "venue": "מתנ\"ס גילה",
       "home_score": null,
       "away_score": null,
-      "status": "pending"
+      "status": "overdue"
     },
     {
       "id": "7|לביא רכבת הקלה|מ. רוה\"מ א",
@@ -1059,7 +1059,7 @@
           "W"
         ],
         "streak": 1,
-        "next_game": "7|ל. לסטטיסטיקה|משרד החוץ"
+        "next_game": "9|בנק מרכנתיל|משרד החוץ"
       }
     },
     {
@@ -1205,7 +1205,7 @@
           "W"
         ],
         "streak": 3,
-        "next_game": "7|בנק ירושלים|משרד האוצר"
+        "next_game": "8|גשר אלנבי|משרד האוצר"
       }
     },
     {
@@ -1282,7 +1282,7 @@
           "W"
         ],
         "streak": 2,
-        "next_game": "7|גשר אלנבי|מ. המשפטים"
+        "next_game": "8|גשר אלנבי|משרד האוצר"
       }
     },
     {
@@ -1351,7 +1351,7 @@
           "L"
         ],
         "streak": -1,
-        "next_game": "7|בנק ירושלים|משרד האוצר"
+        "next_game": "8|בנק ירושלים|ל. לסטטיסטיקה"
       }
     },
     {
@@ -1489,7 +1489,7 @@
           "L"
         ],
         "streak": -1,
-        "next_game": "7|גשר אלנבי|מ. המשפטים"
+        "next_game": "8|הנהלת בתי משפט|מ. המשפטים"
       }
     },
     {
@@ -1558,7 +1558,7 @@
           "L"
         ],
         "streak": -3,
-        "next_game": "7|ל. לסטטיסטיקה|משרד החוץ"
+        "next_game": "8|בנק ירושלים|ל. לסטטיסטיקה"
       }
     },
     {
