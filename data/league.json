@@ -2,12 +2,12 @@
   "season": "2026-2027",
   "source_url": "https://amuta-sport.org.il/leagues/basketball-c/",
   "source": "live",
-  "captured_at": "2026-12-24T07:39:42.892215+02:00",
+  "captured_at": "2026-12-25T07:42:16.001211+02:00",
   "validation": "matched_official_standings",
   "counts": {
     "technical": 12,
-    "played": 23,
-    "overdue": 2,
+    "played": 24,
+    "overdue": 1,
     "pending": 44
   },
   "games": [
@@ -427,9 +427,9 @@
       "datetime": "2026-12-23T18:30:00+02:00",
       "day": "רביעי",
       "venue": "מרכז הפיס-פסגת זאב",
-      "home_score": null,
-      "away_score": null,
-      "status": "overdue"
+      "home_score": 26,
+      "away_score": 56,
+      "status": "played"
     },
     {
       "id": "8|בנק ירושלים|ל. לסטטיסטיקה",
@@ -1072,29 +1072,30 @@
     {
       "name": "הנהלת בתי משפט",
       "official": {
-        "games": 6,
-        "wins": 5,
+        "games": 7,
+        "wins": 6,
         "draws": 0,
         "losses": 1,
         "technical_losses": 0,
-        "points_for": 191,
-        "points_against": 98,
-        "difference": 93,
-        "league_points": 11,
+        "points_for": 247,
+        "points_against": 124,
+        "difference": 123,
+        "league_points": 13,
         "rank": 2
       },
       "professional": {
-        "played": 4,
-        "wins": 3,
+        "played": 5,
+        "wins": 4,
         "losses": 1,
         "technical_wins": 2,
         "technical_losses": 0,
-        "points_for": 151,
-        "points_against": 98,
-        "elo": 1532.61,
+        "points_for": 207,
+        "points_against": 124,
+        "elo": 1543.87,
         "form": [
           "W",
           "L",
+          "W",
           "W",
           "W"
         ],
@@ -1122,19 +1123,26 @@
             "opponent": "משרד החוץ",
             "points_for": 35,
             "points_against": 24
+          },
+          {
+            "game_id": "7|בנק מרכנתיל|הנהלת בתי משפט",
+            "opponent": "בנק מרכנתיל",
+            "points_for": 56,
+            "points_against": 26
           }
         ],
-        "win_pct": 75.0,
-        "avg_for": 37.75,
-        "avg_against": 24.5,
-        "avg_difference": 13.25,
+        "win_pct": 80.0,
+        "avg_for": 41.4,
+        "avg_against": 24.8,
+        "avg_difference": 16.6,
         "last5": [
           "W",
           "L",
           "W",
+          "W",
           "W"
         ],
-        "streak": 2,
+        "streak": 3,
         "next_game": "8|הנהלת בתי משפט|מ. המשפטים"
       }
     },
@@ -1609,27 +1617,28 @@
     {
       "name": "בנק מרכנתיל",
       "official": {
-        "games": 6,
+        "games": 7,
         "wins": 1,
         "draws": 0,
-        "losses": 5,
+        "losses": 6,
         "technical_losses": 0,
-        "points_for": 144,
-        "points_against": 193,
-        "difference": -49,
-        "league_points": 7,
+        "points_for": 170,
+        "points_against": 249,
+        "difference": -79,
+        "league_points": 8,
         "rank": 9
       },
       "professional": {
-        "played": 5,
+        "played": 6,
         "wins": 0,
-        "losses": 5,
+        "losses": 6,
         "technical_wins": 1,
         "technical_losses": 0,
-        "points_for": 124,
-        "points_against": 193,
-        "elo": 1426.6,
+        "points_for": 150,
+        "points_against": 249,
+        "elo": 1415.34,
         "form": [
+          "L",
           "L",
           "L",
           "L",
@@ -1666,12 +1675,18 @@
             "opponent": "גשר אלנבי",
             "points_for": 29,
             "points_against": 32
+          },
+          {
+            "game_id": "7|בנק מרכנתיל|הנהלת בתי משפט",
+            "opponent": "הנהלת בתי משפט",
+            "points_for": 26,
+            "points_against": 56
           }
         ],
         "win_pct": 0.0,
-        "avg_for": 24.8,
-        "avg_against": 38.6,
-        "avg_difference": -13.8,
+        "avg_for": 25.0,
+        "avg_against": 41.5,
+        "avg_difference": -16.5,
         "last5": [
           "L",
           "L",
@@ -1679,7 +1694,7 @@
           "L",
           "L"
         ],
-        "streak": -5,
+        "streak": -6,
         "next_game": "8|בנק מרכנתיל|מ. רוה\"מ א"
       }
     },
