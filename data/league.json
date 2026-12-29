@@ -2,13 +2,13 @@
   "season": "2026-2027",
   "source_url": "https://amuta-sport.org.il/leagues/basketball-c/",
   "source": "live",
-  "captured_at": "2026-12-28T07:50:14.924215+02:00",
+  "captured_at": "2026-12-29T08:15:22.985331+02:00",
   "validation": "matched_official_standings",
   "counts": {
     "technical": 12,
     "played": 24,
-    "overdue": 1,
-    "pending": 44
+    "overdue": 2,
+    "pending": 43
   },
   "games": [
     {
@@ -441,7 +441,7 @@
       "venue": "מתנ\"ס רמות",
       "home_score": null,
       "away_score": null,
-      "status": "pending"
+      "status": "overdue"
     },
     {
       "id": "8|הנהלת בתי משפט|מ. המשפטים",
@@ -1304,7 +1304,7 @@
           "W"
         ],
         "streak": 1,
-        "next_game": "8|בנק ירושלים|ל. לסטטיסטיקה"
+        "next_game": "9|בנק ירושלים|גשר אלנבי"
       }
     },
     {
@@ -1611,7 +1611,7 @@
           "L"
         ],
         "streak": -4,
-        "next_game": "8|בנק ירושלים|ל. לסטטיסטיקה"
+        "next_game": "10|ל. לסטטיסטיקה|מ. המשפטים"
       }
     },
     {
