@@ -2,12 +2,11 @@
   "season": "2026-2027",
   "source_url": "https://amuta-sport.org.il/leagues/basketball-c/",
   "source": "live",
-  "captured_at": "2026-12-31T07:42:26.009631+02:00",
+  "captured_at": "2027-01-01T07:47:21.029718+02:00",
   "validation": "matched_official_standings",
   "counts": {
     "technical": 12,
-    "played": 27,
-    "overdue": 1,
+    "played": 28,
     "pending": 41
   },
   "games": [
@@ -475,9 +474,9 @@
       "datetime": "2026-12-30T17:30:00+02:00",
       "day": "רביעי",
       "venue": "מרכז הפיס-פסגת זאב",
-      "home_score": null,
-      "away_score": null,
-      "status": "overdue"
+      "home_score": 15,
+      "away_score": 24,
+      "status": "played"
     },
     {
       "id": "9|מ. המשפטים|מ. רוה\"מ א",
@@ -1238,34 +1237,126 @@
       }
     },
     {
-      "name": "משרד האוצר",
+      "name": "גשר אלנבי",
       "official": {
-        "games": 7,
-        "wins": 4,
+        "games": 8,
+        "wins": 5,
         "draws": 0,
         "losses": 3,
         "technical_losses": 0,
-        "points_for": 214,
-        "points_against": 178,
-        "difference": 36,
-        "league_points": 11,
+        "points_for": 185,
+        "points_against": 201,
+        "difference": -16,
+        "league_points": 13,
         "rank": 4
       },
       "professional": {
-        "played": 6,
-        "wins": 3,
+        "played": 7,
+        "wins": 4,
         "losses": 3,
         "technical_wins": 1,
         "technical_losses": 0,
-        "points_for": 194,
-        "points_against": 178,
-        "elo": 1502.41,
+        "points_for": 165,
+        "points_against": 201,
+        "elo": 1515.07,
+        "form": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "results": [
+          {
+            "game_id": "1|גשר אלנבי|הנהלת בתי משפט",
+            "opponent": "הנהלת בתי משפט",
+            "points_for": 16,
+            "points_against": 52
+          },
+          {
+            "game_id": "2|גשר אלנבי|מ. רוה\"מ א",
+            "opponent": "מ. רוה\"מ א",
+            "points_for": 22,
+            "points_against": 14
+          },
+          {
+            "game_id": "3|גשר אלנבי|משרד החוץ",
+            "opponent": "משרד החוץ",
+            "points_for": 9,
+            "points_against": 37
+          },
+          {
+            "game_id": "4|גשר אלנבי|ל. לסטטיסטיקה",
+            "opponent": "ל. לסטטיסטיקה",
+            "points_for": 33,
+            "points_against": 22
+          },
+          {
+            "game_id": "6|בנק מרכנתיל|גשר אלנבי",
+            "opponent": "בנק מרכנתיל",
+            "points_for": 32,
+            "points_against": 29
+          },
+          {
+            "game_id": "7|גשר אלנבי|מ. המשפטים",
+            "opponent": "מ. המשפטים",
+            "points_for": 29,
+            "points_against": 32
+          },
+          {
+            "game_id": "8|גשר אלנבי|משרד האוצר",
+            "opponent": "משרד האוצר",
+            "points_for": 24,
+            "points_against": 15
+          }
+        ],
+        "win_pct": 57.14,
+        "avg_for": 23.57,
+        "avg_against": 28.71,
+        "avg_difference": -5.14,
+        "last5": [
+          "L",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "streak": 1,
+        "next_game": "9|בנק ירושלים|גשר אלנבי"
+      }
+    },
+    {
+      "name": "משרד האוצר",
+      "official": {
+        "games": 8,
+        "wins": 4,
+        "draws": 0,
+        "losses": 4,
+        "technical_losses": 0,
+        "points_for": 229,
+        "points_against": 202,
+        "difference": 27,
+        "league_points": 12,
+        "rank": 5
+      },
+      "professional": {
+        "played": 7,
+        "wins": 3,
+        "losses": 4,
+        "technical_wins": 1,
+        "technical_losses": 0,
+        "points_for": 209,
+        "points_against": 202,
+        "elo": 1486.25,
         "form": [
           "L",
           "L",
           "W",
           "W",
           "W",
+          "L",
           "L"
         ],
         "results": [
@@ -1304,20 +1395,26 @@
             "opponent": "בנק ירושלים",
             "points_for": 31,
             "points_against": 35
+          },
+          {
+            "game_id": "8|גשר אלנבי|משרד האוצר",
+            "opponent": "גשר אלנבי",
+            "points_for": 15,
+            "points_against": 24
           }
         ],
-        "win_pct": 50.0,
-        "avg_for": 32.33,
-        "avg_against": 29.67,
-        "avg_difference": 2.67,
+        "win_pct": 42.86,
+        "avg_for": 29.86,
+        "avg_against": 28.86,
+        "avg_difference": 1.0,
         "last5": [
+          "W",
+          "W",
+          "W",
           "L",
-          "W",
-          "W",
-          "W",
           "L"
         ],
-        "streak": -1,
+        "streak": -2,
         "next_game": "9|הנהלת בתי משפט|משרד האוצר"
       }
     },
@@ -1333,7 +1430,7 @@
         "points_against": 133,
         "difference": 32,
         "league_points": 11,
-        "rank": 5
+        "rank": 6
       },
       "professional": {
         "played": 5,
@@ -1410,7 +1507,7 @@
         "points_against": 212,
         "difference": 17,
         "league_points": 11,
-        "rank": 6
+        "rank": 7
       },
       "professional": {
         "played": 6,
@@ -1480,90 +1577,6 @@
         ],
         "streak": 2,
         "next_game": "9|מ. המשפטים|מ. רוה\"מ א"
-      }
-    },
-    {
-      "name": "גשר אלנבי",
-      "official": {
-        "games": 7,
-        "wins": 4,
-        "draws": 0,
-        "losses": 3,
-        "technical_losses": 0,
-        "points_for": 161,
-        "points_against": 186,
-        "difference": -25,
-        "league_points": 11,
-        "rank": 7
-      },
-      "professional": {
-        "played": 6,
-        "wins": 3,
-        "losses": 3,
-        "technical_wins": 1,
-        "technical_losses": 0,
-        "points_for": 141,
-        "points_against": 186,
-        "elo": 1498.9,
-        "form": [
-          "L",
-          "W",
-          "L",
-          "W",
-          "W",
-          "L"
-        ],
-        "results": [
-          {
-            "game_id": "1|גשר אלנבי|הנהלת בתי משפט",
-            "opponent": "הנהלת בתי משפט",
-            "points_for": 16,
-            "points_against": 52
-          },
-          {
-            "game_id": "2|גשר אלנבי|מ. רוה\"מ א",
-            "opponent": "מ. רוה\"מ א",
-            "points_for": 22,
-            "points_against": 14
-          },
-          {
-            "game_id": "3|גשר אלנבי|משרד החוץ",
-            "opponent": "משרד החוץ",
-            "points_for": 9,
-            "points_against": 37
-          },
-          {
-            "game_id": "4|גשר אלנבי|ל. לסטטיסטיקה",
-            "opponent": "ל. לסטטיסטיקה",
-            "points_for": 33,
-            "points_against": 22
-          },
-          {
-            "game_id": "6|בנק מרכנתיל|גשר אלנבי",
-            "opponent": "בנק מרכנתיל",
-            "points_for": 32,
-            "points_against": 29
-          },
-          {
-            "game_id": "7|גשר אלנבי|מ. המשפטים",
-            "opponent": "מ. המשפטים",
-            "points_for": 29,
-            "points_against": 32
-          }
-        ],
-        "win_pct": 50.0,
-        "avg_for": 23.5,
-        "avg_against": 31.0,
-        "avg_difference": -7.5,
-        "last5": [
-          "W",
-          "L",
-          "W",
-          "W",
-          "L"
-        ],
-        "streak": -1,
-        "next_game": "9|בנק ירושלים|גשר אלנבי"
       }
     },
     {
